@@ -1,0 +1,240 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930.27 2649.99" width="930.27" height="2649.99" id="m3b531e__root" data-diagram-type="flowchart">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-edge-label .m-pill-bg,.mercat .m-edge-label .m-shape{fill:var(--m-pill-bg);stroke:var(--m-pill-border);stroke-width:1px}.mercat .m-edge-label .m-label{fill:var(--m-text-sec)}.mercat .t-label{font-size:13px;font-weight:500}.mercat .t-edge{font-size:11px;font-weight:400}</style>
+  <style data-mercat-style="theme-light">#m3b531e__root{--m-text:#1f1f1f;--m-text-sec:#797979;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-pill-bg:#fbfbfb;--m-pill-border:#d7d7d7}</style>
+  <style data-mercat-style="theme-dark">#m3b531e__root.dark{--m-text:#e3e3e3;--m-text-sec:#959595;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-pill-bg:#232323;--m-pill-border:#424242}</style>
+  <g class="mercat mercat-flowchart" transform="translate(6.13, -35)">
+    <defs>
+      <marker id="m3b531e__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node m-edge" id="m3b531e__edge__Inicio__Menu__0" data-role="connector">
+      <path d="M 434.39 86.9 L 434.39 145.55" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__Menu__LeerOp__0" data-role="connector">
+      <path d="M 434.39 217.6 L 434.39 276.25" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__LeerOp__DecOp__0" data-role="connector">
+      <path d="M 434.39 314.5 L 434.39 373.15" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__DecOp__DecSalir__0" data-role="connector">
+      <path d="M 346.13 414.46 L 205.35 414.46 Q 199.35 414.46, 199.35 420.46 L 199.35 573.07" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__DecSalir__Fin__0" data-role="connector">
+      <path d="M 111.09 614.38 L 101.09 614.38 Q 95.09 614.38, 95.09 620.38 L 95.09 684.35 Q 95.09 690.35, 101.09 690.35 L 105.09 690.35 Q 111.09 690.35, 111.09 696.35 L 111.09 813" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__DecSalir__ErrOp__0" data-role="connector">
+      <path d="M 287.61 614.38 L 297.61 614.38 Q 303.61 614.38, 303.61 620.38 L 303.61 684.35 Q 303.61 690.35, 297.61 690.35 L 293.61 690.35 Q 287.61 690.35, 287.61 696.35 L 287.61 813" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__ErrOp__Menu__0" data-role="connector">
+      <path d="M 218.73 832.8 L 218.73 863.25 Q 218.73 869.25, 212.73 869.25 L 14.87 869.25 Q 8.87 869.25, 8.87 863.25 L 8.87 180 Q 8.87 174, 14.87 174 L 348.82 174" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__DecOp__BucleLong__0" data-role="connector">
+      <path d="M 522.65 414.46 L 663.43 414.46 Q 669.43 414.46, 669.43 420.46 L 669.43 594.58" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__BucleLong__ValLong__0" data-role="connector">
+      <path d="M 669.43 632.83 L 669.43 773" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__ValLong__ErrLong__0" data-role="connector">
+      <path d="M 790.72 832.8 L 800.72 832.8 Q 806.72 832.8, 806.72 838.8 L 806.72 921.25 Q 806.72 927.25, 800.72 927.25 L 796.72 927.25 Q 790.72 927.25, 790.72 933.25 L 790.72 1009.9" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__ErrLong__BucleLong__0" data-role="connector">
+      <path d="M 873.67 1029.7 L 903.14 1029.7 Q 909.14 1029.7, 909.14 1023.7 L 909.14 620.38 Q 909.14 614.38, 903.14 614.38 L 726.86 614.38" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__ValLong__PoolBase__0" data-role="connector">
+      <path d="M 548.14 832.8 L 538.14 832.8 Q 532.14 832.8, 532.14 838.8 L 532.14 921.25 Q 532.14 927.25, 538.14 927.25 L 542.14 927.25 Q 548.14 927.25, 548.14 933.25 L 548.14 1009.9" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__PoolBase__PregMayus__0" data-role="connector">
+      <path d="M 552.88 1048.15 L 552.88 1106.8" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__PregMayus__AddMayus__0" data-role="connector">
+      <path d="M 552.88 1201.81 L 552.88 1320.46" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__AddMayus__PregNums__0" data-role="connector">
+      <path d="M 482.65 1358.71 L 482.65 1477.36" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__PregMayus__PregNums__0" data-role="connector">
+      <path d="M 669.6 1154.98 L 679.6 1154.98 Q 685.6 1154.98, 685.6 1160.98 L 685.6 1231.81 Q 685.6 1237.81, 679.6 1237.81 L 629.12 1237.81 Q 623.12 1237.81, 623.12 1243.81 L 623.12 1494.52 Q 623.12 1500.52, 617.12 1500.52 L 535.7 1500.52" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__PregNums__AddNums__0" data-role="connector">
+      <path d="M 482.65 1565.94 L 482.65 1684.59" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__AddNums__PregSimb__0" data-role="connector">
+      <path d="M 417 1722.84 L 417 1841.49" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__PregNums__PregSimb__0" data-role="connector">
+      <path d="M 534.35 1544.13 L 544.35 1544.13 Q 550.35 1544.13, 550.35 1550.13 L 550.35 1600.91 Q 550.35 1601.94, 549.32 1601.94 L 549.32 1601.94 Q 548.29 1601.94, 548.29 1602.97 L 548.29 1858.81 Q 548.29 1864.81, 542.29 1864.81 L 470.7 1864.81" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__PregSimb__AddSimb__0" data-role="connector">
+      <path d="M 417 1930.7 L 417 2049.35" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__AddSimb__InitPass__0" data-role="connector">
+      <path d="M 350.91 2087.6 L 350.91 2206.25" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__PregSimb__InitPass__0" data-role="connector">
+      <path d="M 469.35 1908.73 L 479.35 1908.73 Q 485.35 1908.73, 485.35 1914.73 L 485.35 1965.57 Q 485.35 1966.7, 484.22 1966.7 L 484.22 1966.7 Q 483.09 1966.7, 483.09 1967.82 L 483.09 2228.5 Q 483.09 2234.5, 477.09 2234.5 L 425.82 2234.5" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__InitPass__BucleFor__0" data-role="connector">
+      <path d="M 350.91 2261.4 L 350.91 2320.05" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__BucleFor__GenChar__0" data-role="connector">
+      <path d="M 350.91 2399.29 L 350.91 2445.29 Q 350.91 2451.29, 356.91 2451.29 L 478.76 2451.29 Q 484.76 2451.29, 484.76 2457.29 L 484.76 2517.94" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__GenChar__BucleFor__0" data-role="connector">
+      <path d="M 617.35 2546.19 L 631.35 2546.19 Q 637.35 2546.19, 637.35 2540.19 L 637.35 2366.34 Q 637.35 2360.34, 631.35 2360.34 L 436.32 2360.34" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__BucleFor__Eval__0" data-role="connector">
+      <path d="M 266.86 2360.34 L 256.86 2360.34 Q 250.86 2360.34, 250.86 2366.34 L 250.86 2429.29 Q 250.86 2435.29, 256.86 2435.29 L 260.86 2435.29 Q 266.86 2435.29, 266.86 2441.29 L 266.86 2517.94" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__Eval__Mostrar__0" data-role="connector">
+      <path d="M 217.07 2573.09 L 217.07 2631.74" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m3b531e__edge__Mostrar__Menu__0" data-role="connector">
+      <path d="M 127.93 2651.54 L 14.87 2651.54 Q 8.87 2651.54, 8.87 2645.54 L 8.87 196.5 Q 8.87 190.5, 14.87 190.5 L 341.59 190.5" class="m-path" marker-end="url(#m3b531e__mk-arrow)"/>
+    </g>
+    <g class="m-node m-node--stadium" id="m3b531e__node__Inicio" data-role="vertex">
+      <rect x="402.89" y="50" width="63.01" height="36.9" rx="18.45" ry="18.45" class="m-shape"/>
+      <text x="434.39" y="68.45" class="m-label t-label" text-anchor="middle">Inicio</text>
+    </g>
+    <g class="m-node m-node--parallelogram" id="m3b531e__node__Menu" data-role="vertex">
+      <polygon points="362.06,146.9 537.72,146.9 506.72,217.6 331.06,217.6" class="m-shape"/>
+      <text x="434.39" y="182.25" class="m-label t-label" text-anchor="middle"><tspan x="434.39" dy="-16.9px">Mostrar Menú:</tspan><tspan x="434.39" dy="16.9px">1. Generar contraseña</tspan><tspan x="434.39" dy="16.9px">2. Salir</tspan></text>
+    </g>
+    <g class="m-node m-node--parallelogram" id="m3b531e__node__LeerOp" data-role="vertex">
+      <polygon points="393.15,277.6 493.31,277.6 475.63,314.5 375.47,314.5" class="m-shape"/>
+      <text x="434.39" y="296.05" class="m-label t-label" text-anchor="middle">Leer opción</text>
+    </g>
+    <g class="m-node m-node--diamond" id="m3b531e__node__DecOp" data-role="vertex">
+      <polygon points="434.39,374.5 522.65,414.46 434.39,454.42 346.13,414.46" class="m-shape"/>
+      <text x="434.39" y="414.46" class="m-label t-label" text-anchor="middle">¿Opción == 1?</text>
+    </g>
+    <g class="m-node m-node--diamond" id="m3b531e__node__DecSalir" data-role="vertex">
+      <polygon points="199.35,574.42 287.61,614.38 199.35,654.35 111.09,614.38" class="m-shape"/>
+      <text x="199.35" y="614.38" class="m-label t-label" text-anchor="middle">¿Opción == 2?</text>
+    </g>
+    <g class="m-node m-node--parallelogram" id="m3b531e__node__BucleLong" data-role="vertex">
+      <polygon points="623.25,595.93 735.4,595.93 715.61,632.83 603.46,632.83" class="m-shape"/>
+      <text x="669.43" y="614.38" class="m-label t-label" text-anchor="middle">Pedir longitud</text>
+    </g>
+    <g class="m-node m-node--stadium" id="m3b531e__node__Fin" data-role="vertex">
+      <rect x="28.87" y="814.35" width="135.12" height="36.9" rx="18.45" ry="18.45" class="m-shape"/>
+      <text x="96.43" y="832.8" class="m-label t-label" text-anchor="middle">Fin del programa</text>
+    </g>
+    <g class="m-node m-node--parallelogram" id="m3b531e__node__ErrOp" data-role="vertex">
+      <polygon points="233.47,814.35 400.54,814.35 371.06,851.25 203.99,851.25" class="m-shape"/>
+      <text x="302.27" y="832.8" class="m-label t-label" text-anchor="middle">Mostrar: Opción inválida</text>
+    </g>
+    <g class="m-node m-node--diamond" id="m3b531e__node__ValLong" data-role="vertex">
+      <polygon points="669.43,774.35 790.72,832.8 669.43,891.25 548.14,832.8" class="m-shape"/>
+      <text x="669.43" y="832.8" class="m-label t-label" text-anchor="middle"><tspan x="669.43" dy="-8.45px">¿Es número y</tspan><tspan x="669.43" dy="16.9px">8 &lt;= longitud &lt;= 64?</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m3b531e__node__PoolBase" data-role="vertex">
+      <rect x="462.95" y="1011.25" width="179.86" height="36.9" class="m-shape"/>
+      <text x="552.88" y="1029.7" class="m-label t-label" text-anchor="middle">caracteres = minúsculas</text>
+    </g>
+    <g class="m-node m-node--parallelogram" id="m3b531e__node__ErrLong" data-role="vertex">
+      <polygon points="713.76,1011.25 889.14,1011.25 858.2,1048.15 682.81,1048.15" class="m-shape"/>
+      <text x="785.98" y="1029.7" class="m-label t-label" text-anchor="middle">Mostrar: Longitud inválida</text>
+    </g>
+    <g class="m-node m-node--diamond" id="m3b531e__node__PregMayus" data-role="vertex">
+      <polygon points="552.88,1108.15 669.6,1154.98 552.88,1201.81 436.17,1154.98" class="m-shape"/>
+      <text x="552.88" y="1154.98" class="m-label t-label" text-anchor="middle">¿Incluir mayúsculas?</text>
+    </g>
+    <g class="m-node m-node--rect" id="m3b531e__node__AddMayus" data-role="vertex">
+      <rect x="387.18" y="1321.81" width="190.94" height="36.9" class="m-shape"/>
+      <text x="482.65" y="1340.26" class="m-label t-label" text-anchor="middle">caracteres += mayúsculas</text>
+    </g>
+    <g class="m-node m-node--diamond" id="m3b531e__node__PregNums" data-role="vertex">
+      <polygon points="482.65,1478.71 586.06,1522.33 482.65,1565.94 379.24,1522.33" class="m-shape"/>
+      <text x="482.65" y="1522.33" class="m-label t-label" text-anchor="middle">¿Incluir números?</text>
+    </g>
+    <g class="m-node m-node--rect" id="m3b531e__node__AddNums" data-role="vertex">
+      <rect x="330.71" y="1685.94" width="172.58" height="36.9" class="m-shape"/>
+      <text x="417" y="1704.39" class="m-label t-label" text-anchor="middle">caracteres += números</text>
+    </g>
+    <g class="m-node m-node--diamond" id="m3b531e__node__PregSimb" data-role="vertex">
+      <polygon points="417,1842.84 521.69,1886.77 417,1930.7 312.31,1886.77" class="m-shape"/>
+      <text x="417" y="1886.77" class="m-label t-label" text-anchor="middle">¿Incluir símbolos?</text>
+    </g>
+    <g class="m-node m-node--rect" id="m3b531e__node__AddSimb" data-role="vertex">
+      <rect x="263.74" y="2050.7" width="174.35" height="36.9" class="m-shape"/>
+      <text x="350.91" y="2069.15" class="m-label t-label" text-anchor="middle">caracteres += símbolos</text>
+    </g>
+    <g class="m-node m-node--rect" id="m3b531e__node__InitPass" data-role="vertex">
+      <rect x="277.36" y="2207.6" width="147.1" height="53.8" class="m-shape"/>
+      <text x="350.91" y="2234.5" class="m-label t-label" text-anchor="middle"><tspan x="350.91" dy="-8.45px">contrasena = vacío</tspan><tspan x="350.91" dy="16.9px">i = 0</tspan></text>
+    </g>
+    <g class="m-node m-node--diamond" id="m3b531e__node__BucleFor" data-role="vertex">
+      <polygon points="350.91,2321.4 434.97,2360.34 350.91,2399.29 266.86,2360.34" class="m-shape"/>
+      <text x="350.91" y="2360.34" class="m-label t-label" text-anchor="middle">¿i &lt; longitud?</text>
+    </g>
+    <g class="m-node m-node--rect" id="m3b531e__node__Eval" data-role="vertex">
+      <rect x="121.98" y="2519.29" width="190.19" height="53.8" class="m-shape"/>
+      <text x="217.07" y="2546.19" class="m-label t-label" text-anchor="middle"><tspan x="217.07" dy="-8.45px">Evaluar nivel de fortaleza:</tspan><tspan x="217.07" dy="16.9px">Débil / Media / Fuerte</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m3b531e__node__GenChar" data-role="vertex">
+      <rect x="352.16" y="2519.29" width="265.18" height="53.8" class="m-shape"/>
+      <text x="484.76" y="2546.19" class="m-label t-label" text-anchor="middle"><tspan x="484.76" dy="-8.45px">contrasena += aleatorio de caracteres</tspan><tspan x="484.76" dy="16.9px">i = i + 1</tspan></text>
+    </g>
+    <g class="m-node m-node--parallelogram" id="m3b531e__node__Mostrar" data-role="vertex">
+      <polygon points="143.66,2633.09 321.95,2633.09 290.48,2669.99 112.2,2669.99" class="m-shape"/>
+      <text x="217.07" y="2651.54" class="m-label t-label" text-anchor="middle">Mostrar contraseña y nivel</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="186.09" y="483.29" width="26.51" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="199.35" y="494.44" class="m-label t-edge" text-anchor="middle">No</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="99.89" y="741.2" width="22.4" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="111.09" y="752.35" class="m-label t-edge" text-anchor="middle">Sí</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="274.36" y="741.2" width="26.51" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="287.61" y="752.35" class="m-label t-edge" text-anchor="middle">No</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="658.23" y="494.05" width="22.4" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="669.43" y="505.2" class="m-label t-edge" text-anchor="middle">Sí</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="805.46" y="868.87" width="26.51" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="818.72" y="880.02" class="m-label t-edge" text-anchor="middle">No</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="509.29" y="868.87" width="22.4" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="520.49" y="880.02" class="m-label t-edge" text-anchor="middle">Sí</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="541.69" y="1250.66" width="22.4" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="552.88" y="1261.81" class="m-label t-edge" text-anchor="middle">Sí</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="609.86" y="1358.01" width="26.51" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="623.12" y="1369.16" class="m-label t-edge" text-anchor="middle">No</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="471.45" y="1614.79" width="22.4" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="482.65" y="1625.94" class="m-label t-edge" text-anchor="middle">Sí</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="535.04" y="1722.22" width="26.51" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="548.29" y="1733.37" class="m-label t-edge" text-anchor="middle">No</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="405.8" y="1979.55" width="22.4" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="417" y="1990.7" class="m-label t-edge" text-anchor="middle">Sí</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="469.84" y="2089.45" width="26.51" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="483.09" y="2100.6" class="m-label t-edge" text-anchor="middle">No</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="406.64" y="2440.14" width="22.4" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="417.83" y="2451.29" class="m-label t-edge" text-anchor="middle">Sí</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="253.6" y="2466.14" width="26.51" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="266.86" y="2477.29" class="m-label t-edge" text-anchor="middle">No</text>
+    </g>
+  </g>
+</svg>
