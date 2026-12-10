@@ -1,7 +1,7 @@
 # generador-contrasenas-seguras
 # El impacto de las nuevas tecnologías en la sociedad: Generador de Contraseñas Seguras
 
-* **Integrantes:** Ronald David Gonzaga Lopez
+* **Autor:** Ronald David Gonzaga Lopez
 * **Fecha:13 Diciembre 2026**
 * **Objetivo del sistema:** Desarrollar una herramienta informática en Python que mitigue el riesgo de robo de identidad y ataques de fuerza bruta en la sociedad digital, generando claves criptográficamente seguras y evaluando su nivel de fortaleza.
 
